@@ -45,7 +45,7 @@ export function EntryLinePage() {
       try {
         const { data } = await getUserProfileWithTicket(line_uid);
 
-        if (data) {
+        if (data?.first_name) {
           router.replace("/portal/profile");
         } else {
           router.replace("/portal/consent");

@@ -8,4 +8,13 @@ export interface SystemConfig {
   special_r23_status: boolean | null;
 }
 
-
+export type UpsertUserPayload = {
+  line_uid: string;
+  first_name: string;
+  last_name: string;
+  phone_number: string;
+  age_range: string | number;
+  gender: string;
+  consent: boolean;
+  register_type: string;
+};

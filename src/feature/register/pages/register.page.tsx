@@ -6,7 +6,11 @@ import LogoFWD from "@/common/components/templates/LogoFWD";
 import Card from "@/common/components/templates/Card";
 import Header from "@/common/components/templates/Header";
 
-export default function Register() {
+type Props = {
+  lineUid: string;
+};
+
+export default function Register({ lineUid }: Props) {
   return (
     <main>
       <Card>
@@ -18,7 +22,7 @@ export default function Register() {
 
         {/* content */}
         <Body>
-          <FormRegister />
+          <FormRegister lineUid={lineUid}/>
         </Body>
       </Card>
     </main>

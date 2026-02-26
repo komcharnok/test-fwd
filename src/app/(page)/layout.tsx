@@ -13,8 +13,7 @@ export default function PagesLayout({
   return (
     <>
       {loading ? <LoadingComponent /> : null}
-      <main className="bg-red-300 w-full max-w-[540px] md:max-w-[1024px] mx-auto">
-      {/* <main className="bg-gradient-to-b from-primary to-primaryDark w-full max-w-[540px] md:max-w-[1024px] mx-auto"> */}
+      <main className="bg-gradient-to-b from-primary to-primaryDark w-full max-w-[540px] md:max-w-[1024px] mx-auto">
         {children}
       </main>
     </>
